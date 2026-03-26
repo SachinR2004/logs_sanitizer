@@ -1,0 +1,35 @@
+# pii_shield/config.yaml
+
+# Master Kill Switch
+engine:
+  enabled: true
+
+# Regex / Structured Data Rules
+regex_rules:
+  EMAIL: true
+  PHONE_IN: true
+  PHONE_INTL: true
+  AADHAAR: true
+  PAN_CARD: true
+  CREDIT_CARD: true
+  IP_ADDRESS: true
+  PASSWORD_CONTEXT: true
+  # Example of a rule turned off by default to reduce noise
+  DATE_OF_BIRTH: false
+
+# NLP / AI Engine Settings
+ner_engine:
+  enabled: true
+  confidence_threshold: 0.85
+
+# Secret / Entropy Detector Settings
+entropy_engine:
+  enabled: true
+  threshold: 3.5      # Lowered to catch AWS keys
+  min_length: 12
+
+# PII Exfiltration / Anomaly Detector Settings
+anomaly_detector:
+  enabled: true
+  time_window_seconds: 10
+  spike_threshold: 30

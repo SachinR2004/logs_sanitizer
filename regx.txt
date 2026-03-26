@@ -1,0 +1,20 @@
+SYMBOL    MEANING                          EXAMPLE
+──────────────────────────────────────────────────────────
+\d        any digit (0-9)                  \d matches "5"
+\w        any letter, digit, underscore    \w matches "a", "Z", "3", "_"
+\s        any whitespace (space, tab)      \s matches " "
+.         any single character at all      . matches "a", "5", "@", etc.
+
+{3}       exactly 3 of the thing before    \d{3} matches "123"
+{2,4}     between 2 and 4 of it            \d{2,4} matches "12", "123", "1234"
++         one or more                       \d+ matches "1", "99", "12345"
+*         zero or more                      \d* matches "", "1", "999"
+?         zero or one (makes it optional)  \d? matches "" or "5"
+
+[-.]      a choice: either - or .          [-.\s] means dash, dot, or space
+[a-z]     any lowercase letter             [a-zA-Z] means any letter at all
+[^abc]    NOT a, b, or c                   [^\s] means "not whitespace"
+
+\b        word boundary (edge of a word)   \b stops matching mid-word
+(abc)     group — treat abc as one unit    (\d{4}) groups four digits together
+|         OR                               cat|dog matches "cat" or "dog"

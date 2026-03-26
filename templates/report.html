@@ -1,0 +1,124 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-10">
+    <div class="flex items-center gap-4">
+        <div class="w-14 h-14 bg-emerald-500/10 rounded-2xl flex items-center justify-center border border-emerald-500/20 shadow-lg shadow-emerald-900/10">
+            <i class="fas fa-file-shield text-emerald-500 text-2xl"></i>
+        </div>
+        <div>
+            <h2 class="text-3xl font-bold text-white tracking-tight">Security Audit Report</h2>
+            <p class="text-slate-500 text-sm mt-1 font-mono uppercase tracking-widest text-[10px]">Reference: #SR-2026-0326-BENGALURU</p>
+        </div>
+    </div>
+    
+    <div class="flex gap-3">
+        <button onclick="window.print()" class="px-5 py-2.5 rounded-xl bg-slate-800 border border-slate-700 text-white font-bold text-sm hover:bg-slate-700 transition-all flex items-center gap-2">
+            <i class="fas fa-print"></i> Export PDF
+        </button>
+        <button class="px-5 py-2.5 rounded-xl bg-blue-600 text-white font-bold text-sm hover:bg-blue-500 shadow-lg shadow-blue-900/30 transition-all flex items-center gap-2">
+            <i class="fas fa-share-nodes"></i> Share with DPO
+        </button>
+    </div>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+    
+    <div class="lg:col-span-2 bg-slate-900/60 border border-slate-800 rounded-3xl p-8 backdrop-blur-sm">
+        <h4 class="text-slate-400 text-xs font-bold uppercase tracking-widest mb-6">PII Distribution & Risk Analysis</h4>
+        <div class="flex items-center gap-12">
+            <div class="relative w-32 h-32 flex items-center justify-center">
+                <svg class="w-full h-full transform -rotate-90">
+                    <circle cx="64" cy="64" r="58" stroke="currentColor" stroke-width="8" fill="transparent" class="text-slate-800"/>
+                    <circle cx="64" cy="64" r="58" stroke="currentColor" stroke-width="8" fill="transparent" stroke-dasharray="364" stroke-dashoffset="100" class="text-blue-500"/>
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                    <span class="text-2xl font-bold text-white">72%</span>
+                    <span class="text-[8px] text-slate-500 font-bold uppercase">Critical</span>
+                </div>
+            </div>
+            
+            <div class="flex-grow grid grid-cols-2 gap-4">
+                <div class="p-3 rounded-xl bg-slate-950/50 border border-slate-800">
+                    <p class="text-[9px] font-bold text-slate-500 uppercase">Emails Detected</p>
+                    <p class="text-lg font-bold text-white">482 <span class="text-[10px] text-emerald-500 ml-1"><i class="fas fa-caret-up"></i> 12%</span></p>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-950/50 border border-slate-800">
+                    <p class="text-[9px] font-bold text-slate-500 uppercase">Gov IDs Masked</p>
+                    <p class="text-lg font-bold text-white">156 <span class="text-[10px] text-slate-500 ml-1">Stable</span></p>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-950/50 border border-slate-800">
+                    <p class="text-[9px] font-bold text-slate-500 uppercase">Secrets Intercepted</p>
+                    <p class="text-lg font-bold text-red-400">12 <span class="text-[10px] text-red-500 ml-1"><i class="fas fa-warning"></i> High</span></p>
+                </div>
+                <div class="p-3 rounded-xl bg-slate-950/50 border border-slate-800">
+                    <p class="text-[9px] font-bold text-slate-500 uppercase">System Uptime</p>
+                    <p class="text-lg font-bold text-white">99.9%</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bg-gradient-to-br from-indigo-600/20 to-blue-600/20 border border-blue-500/20 rounded-3xl p-8 flex flex-col justify-center items-center text-center">
+        <div class="w-20 h-20 rounded-full bg-blue-600 flex items-center justify-center text-3xl text-white shadow-xl shadow-blue-900/40 mb-4">
+            A+
+        </div>
+        <h3 class="text-xl font-bold text-white">Security Rating</h3>
+        <p class="text-blue-300/60 text-xs mt-2 font-medium">System meets HIPAA and GDPR Article 32(1) standards for pseudonymization.</p>
+    </div>
+</div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+    <div class="bg-slate-900/60 border border-slate-800 rounded-3xl p-6">
+        <h4 class="text-white font-bold mb-4 flex items-center gap-2">
+            <i class="fas fa-scale-balanced text-indigo-400 text-sm"></i> Compliance Alignment
+        </h4>
+        <ul class="space-y-4">
+            <li class="flex items-center justify-between p-3 rounded-xl bg-slate-950/40 border border-slate-800/60">
+                <span class="text-xs text-slate-400">GDPR Right to be Forgotten</span>
+                <span class="text-[9px] font-bold text-emerald-500 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20 uppercase">Compliant</span>
+            </li>
+            <li class="flex items-center justify-between p-3 rounded-xl bg-slate-950/40 border border-slate-800/60">
+                <span class="text-xs text-slate-400">HIPAA Technical Safeguards</span>
+                <span class="text-[9px] font-bold text-emerald-500 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20 uppercase">Compliant</span>
+            </li>
+            <li class="flex items-center justify-between p-3 rounded-xl bg-slate-950/40 border border-slate-800/60">
+                <span class="text-xs text-slate-400">Pre-Write Sanitization Policy</span>
+                <span class="text-[9px] font-bold text-emerald-500 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20 uppercase">Compliant</span>
+            </li>
+        </ul>
+    </div>
+
+    <div class="bg-slate-900/60 border border-slate-800 rounded-3xl p-6">
+        <h4 class="text-white font-bold mb-4 flex items-center gap-2">
+            <i class="fas fa-history text-slate-400 text-sm"></i> Access History (Vault)
+        </h4>
+        <div class="space-y-3 font-mono text-[10px]">
+            <div class="p-2 border-b border-slate-800 text-slate-500">
+                <span class="text-indigo-400">[2026-03-26 14:10]</span> Admin REVEALED token #F3A9 for CaseID: #FRAUD-12
+            </div>
+            <div class="p-2 border-b border-slate-800 text-slate-500">
+                <span class="text-indigo-400">[2026-03-26 12:45]</span> System REJECTED reveal attempt for #A2B1 (Invalid Key)
+            </div>
+            <div class="p-2 text-slate-500">
+                <span class="text-indigo-400">[2026-03-26 09:12]</span> Config UPDATED: Added NER entity [LOCATION]
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="border-t border-slate-800 pt-6 text-center">
+    <p class="text-slate-600 text-[9px] uppercase tracking-[0.3em]">PII Shield &copy; |</p>
+</div>
+
+<style>
+    @media print {
+        body { background: white !important; color: black !important; }
+        .bg-slate-900\/60, .bg-slate-950\/50, .bg-slate-900\/40 { background: white !important; border-color: #ddd !important; }
+        .text-white, .text-slate-400, .text-slate-500 { color: black !important; }
+        .bg-blue-600, .bg-indigo-600 { background: black !important; color: white !important; }
+        nav, button { display: none !important; }
+    }
+</style>
+
+{% endblock %}

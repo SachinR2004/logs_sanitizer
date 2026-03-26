@@ -1,0 +1,119 @@
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production [ORGANIZATION::tok_71c1295e] server [HIGH_ENTROPY_SECRET::tok_ce654fbd]
+ * Running on http://[IP_ADDRESS::tok_d841bd35]:5000
+[33mPress CTRL+C to [ORGANIZATION::tok_3833ebc1]m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 807-546-139
+[IP_ADDRESS::tok_2480b51e] - - [26/Mar/2026 19:49:17] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_bd4d5325] - - [26/Mar/2026 19:49:17] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_b0d9dddb] - - [26/Mar/2026 19:49:17] "GET /static/css/style.css HTTP/1.1" 200 -
+[IP_ADDRESS::tok_cba74f64] - - [26/Mar/2026 19:49:38] "[33mGET /favicon.ico [ORGANIZATION::tok_918cd602]m" 404 -
+[IP_ADDRESS::tok_1cc395db] - - [26/Mar/2026 19:50:48] "GET /vault HTTP/1.1" 200 -
+[IP_ADDRESS::tok_a752a0a4] - - [26/Mar/2026 19:50:48] "[33mGET /static/js/main.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_a4094c78] - - [26/Mar/2026 19:50:48] "[36mGET /static/css/style.css [ORGANIZATION::tok_b2d47d85]m" 304 -
+[IP_ADDRESS::tok_b8735c82] - - [26/Mar/2026 19:51:28] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_0740e6f7] - - [26/Mar/2026 19:51:28] "[36mGET /static/css/style.css [ORGANIZATION::tok_776574be]m" 304 -
+[IP_ADDRESS::tok_7185a376] - - [26/Mar/2026 19:51:28] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_6bdaf2ca] - - [26/Mar/2026 19:54:27] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_ffdfe32d] - - [26/Mar/2026 19:54:27] "[36mGET /static/css/style.css [ORGANIZATION::tok_c37b14d8]m" 304 -
+[IP_ADDRESS::tok_6648ffd2] - - [26/Mar/2026 19:54:27] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_76c58e37] - - [26/Mar/2026 19:54:35] "GET /vault HTTP/1.1" 200 -
+[IP_ADDRESS::tok_8e0906fc] - - [26/Mar/2026 19:54:35] "[33mGET /static/js/main.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_54a077db] - - [26/Mar/2026 19:54:35] "[36mGET /static/css/style.css [ORGANIZATION::tok_6b7b96d7]m" 304 -
+[IP_ADDRESS::tok_9367affb] - - [26/Mar/2026 19:54:39] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_a541d55e] - - [26/Mar/2026 19:54:39] "[36mGET /static/css/style.css [ORGANIZATION::tok_78748b5a]m" 304 -
+[IP_ADDRESS::tok_7143ed85] - - [26/Mar/2026 19:54:39] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+REGISTRATION: Note_Entry | N/A | N/A
+[IP_ADDRESS::tok_c396f5a5] - - [26/Mar/2026 19:54:59] "POST /api/submit HTTP/1.1" 200 -
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production [ORGANIZATION::tok_9fa04de7] server [HIGH_ENTROPY_SECRET::tok_c3796625]
+ * Running on http://[IP_ADDRESS::tok_827b8884]:5000
+[33mPress CTRL+C to [ORGANIZATION::tok_6ff1d297]m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 807-546-139
+[IP_ADDRESS::tok_591615f8] - - [26/Mar/2026 19:59:43] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_99e0a0ff] - - [26/Mar/2026 19:59:43] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_c94ba431] - - [26/Mar/2026 19:59:43] "[36mGET /static/css/style.css [ORGANIZATION::tok_20fc625e]m" 304 -
+[IP_ADDRESS::tok_a309ef62] - - [26/Mar/2026 19:59:44] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_43c380b0] - - [26/Mar/2026 19:59:45] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_90114ea6] - - [26/Mar/2026 19:59:45] "[36mGET /static/css/style.css [ORGANIZATION::tok_e1d677b4]m" 304 -
+[IP_ADDRESS::tok_e2ea3f32] - - [26/Mar/2026 19:59:45] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_6674454f] - - [26/Mar/2026 19:59:45] "[36mGET /static/css/style.css [ORGANIZATION::tok_e7668bbd]m" 304 -
+[IP_ADDRESS::tok_870a7113] - - [26/Mar/2026 19:59:45] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_d440b26b] - - [26/Mar/2026 20:00:51] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_f86c99be] - - [26/Mar/2026 20:00:51] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_3a290ec4] - - [26/Mar/2026 20:00:51] "[36mGET /static/css/style.css [ORGANIZATION::tok_04996eb0]m" 304 -
+[IP_ADDRESS::tok_7caf5d6e] - - [26/Mar/2026 20:01:19] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_52571cbd] - - [26/Mar/2026 20:01:19] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_116071fb] - - [26/Mar/2026 20:01:19] "[36mGET /static/css/style.css [ORGANIZATION::tok_e4982c9e]m" 304 -
+[IP_ADDRESS::tok_fdd1927f] - - [26/Mar/2026 20:01:25] "GET /vault HTTP/1.1" 200 -
+[IP_ADDRESS::tok_65fefd35] - - [26/Mar/2026 20:01:25] "[36mGET /static/css/style.css [ORGANIZATION::tok_2cba1843]m" 304 -
+[IP_ADDRESS::tok_03251374] - - [26/Mar/2026 20:01:25] "[33mGET /static/js/main.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_34041c25] - - [26/Mar/2026 20:01:29] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_fbec1ba1] - - [26/Mar/2026 20:01:29] "[36mGET /static/css/style.css [ORGANIZATION::tok_dd40153b]m" 304 -
+[IP_ADDRESS::tok_20302b1a] - - [26/Mar/2026 20:01:29] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_35c1d826] - - [26/Mar/2026 20:03:59] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_ca827bfd] - - [26/Mar/2026 20:03:59] "[36mGET /static/css/style.css [ORGANIZATION::tok_9517b5ed]m" 304 -
+[IP_ADDRESS::tok_66d66449] - - [26/Mar/2026 20:03:59] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_14f33283] - - [26/Mar/2026 20:04:02] "GET /vault HTTP/1.1" 200 -
+[IP_ADDRESS::tok_203475c8] - - [26/Mar/2026 20:04:02] "[36mGET /static/css/style.css [ORGANIZATION::tok_f56a12f0]m" 304 -
+[IP_ADDRESS::tok_6e01f88c] - - [26/Mar/2026 20:04:02] "[33mGET /static/js/main.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_b7922ebc] - - [26/Mar/2026 20:04:09] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_f7b0223d] - - [26/Mar/2026 20:04:09] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_2615cbc8] - - [26/Mar/2026 20:04:09] "[36mGET /static/css/style.css [ORGANIZATION::tok_27033db8]m" 304 -
+[IP_ADDRESS::tok_79e3d603] - - [26/Mar/2026 20:04:18] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_a36b6493] - - [26/Mar/2026 20:04:18] "[36mGET /static/css/style.css [ORGANIZATION::tok_945b530a]m" 304 -
+[IP_ADDRESS::tok_8e913b0b] - - [26/Mar/2026 20:04:18] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+ * Detected change in [HIGH_ENTROPY_SECRET::tok_32c77937] reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 807-546-139
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production [ORGANIZATION::tok_6d911582] server [HIGH_ENTROPY_SECRET::tok_7d357adb]
+ * Running on http://[IP_ADDRESS::tok_270b41a6]:5000
+[33mPress CTRL+C to [ORGANIZATION::tok_bfb6a539]m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 807-546-139
+[IP_ADDRESS::tok_a7257248] - - [26/Mar/2026 20:07:07] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_1db61a94] - - [26/Mar/2026 20:07:07] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_cb532629] - - [26/Mar/2026 20:07:07] "[36mGET /static/css/style.css [ORGANIZATION::tok_2747b5d9]m" 304 -
+[IP_ADDRESS::tok_a82e3113] - - [26/Mar/2026 20:07:24] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_0fae69a1] - - [26/Mar/2026 20:07:24] "[36mGET /static/css/style.css [ORGANIZATION::tok_40644413]m" 304 -
+[IP_ADDRESS::tok_651a11f8] - - [26/Mar/2026 20:07:24] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_c8073aa8] - - [26/Mar/2026 20:08:53] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_30725864] - - [26/Mar/2026 20:08:54] "[36mGET /static/css/style.css [ORGANIZATION::tok_dff1f575]m" 304 -
+[IP_ADDRESS::tok_02542bf4] - - [26/Mar/2026 20:08:54] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production [ORGANIZATION::tok_f6e0ed5b] server [HIGH_ENTROPY_SECRET::tok_50b0a7a2]
+ * Running on http://[IP_ADDRESS::tok_32033c98]:5000
+[33mPress CTRL+C to [ORGANIZATION::tok_afeb0014]m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 807-546-139
+[IP_ADDRESS::tok_fcead5db] - - [26/Mar/2026 20:16:22] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_feb8a5df] - - [26/Mar/2026 20:16:22] "[36mGET /static/css/style.css [ORGANIZATION::tok_f147e56c]m" 304 -
+[IP_ADDRESS::tok_d75cea44] - - [26/Mar/2026 20:16:22] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_bed0ba34] - - [26/Mar/2026 20:16:25] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_d87dbd14] - - [26/Mar/2026 20:16:25] "[36mGET /static/css/style.css [ORGANIZATION::tok_121e149d]m" 304 -
+[IP_ADDRESS::tok_87ea667a] - - [26/Mar/2026 20:16:25] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_b5d8ed37] - - [26/Mar/2026 20:16:25] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_4a825d28] - - [26/Mar/2026 20:16:25] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_8597c83c] - - [26/Mar/2026 20:16:25] "[36mGET /static/css/style.css [ORGANIZATION::tok_df54caee]m" 304 -
+[IP_ADDRESS::tok_174001d3] - - [26/Mar/2026 20:16:44] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_4bbd2a4a] - - [26/Mar/2026 20:16:44] "[36mGET /static/css/style.css [ORGANIZATION::tok_b01ff38e]m" 304 -
+[IP_ADDRESS::tok_2df64063] - - [26/Mar/2026 20:16:44] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+ * Detected change in [HIGH_ENTROPY_SECRET::tok_bfb0a715] reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 807-546-139
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production [ORGANIZATION::tok_d128dede] server [HIGH_ENTROPY_SECRET::tok_8f1727e2]
+ * Running on http://[IP_ADDRESS::tok_3f50bd4b]:5000
+[33mPress CTRL+C to [ORGANIZATION::tok_f0ce8cd8]m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 807-546-139
+[IP_ADDRESS::tok_479c91e4] - - [26/Mar/2026 20:17:36] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_474ff3c4] - - [26/Mar/2026 20:17:36] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -
+[IP_ADDRESS::tok_eeaec54c] - - [26/Mar/2026 20:17:36] "[36mGET /static/css/style.css [ORGANIZATION::tok_ccc11849]m" 304 -
+[IP_ADDRESS::tok_b86cee4d] - - [26/Mar/2026 20:17:52] "GET / HTTP/1.1" 200 -
+[IP_ADDRESS::tok_96b11c7f] - - [26/Mar/2026 20:17:52] "[36mGET /static/css/style.css [ORGANIZATION::tok_2f12852f]m" 304 -
+[IP_ADDRESS::tok_930ad972] - - [26/Mar/2026 20:17:52] "[33mGET /static/js/stream.js HTTP/1.1[0m" 404 -

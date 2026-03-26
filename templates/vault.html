@@ -1,0 +1,91 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="mb-10 flex flex-col md:flex-row md:items-center justify-between gap-6 animate-in">
+    <div>
+        <h2 class="text-3xl font-bold text-white flex items-center gap-3">
+            <span class="w-12 h-12 bg-indigo-600/20 rounded-2xl flex items-center justify-center border border-indigo-500/30 text-indigo-500 shadow-lg shadow-indigo-900/20">
+                <i class="fas fa-vault"></i>
+            </span>
+            Identity Vault
+        </h2>
+        <p class="text-slate-500 mt-2 max-w-xl text-sm font-medium">Authorized access to underlying PII for clinical auditing and forensic investigations.</p>
+    </div>
+    <div class="bg-slate-900/60 border border-slate-800 rounded-2xl px-5 py-3 flex items-center gap-4">
+        <div class="text-right">
+            <p class="text-[9px] font-bold text-slate-500 uppercase tracking-widest">Vault Status</p>
+            <p class="text-xs font-bold text-emerald-500 uppercase flex items-center gap-2 justify-end">
+                <i class="fas fa-lock"></i> AES-256 Encrypted
+            </p>
+        </div>
+    </div>
+</div>
+
+<div class="bg-slate-900/60 border border-slate-800 rounded-3xl overflow-hidden shadow-2xl backdrop-blur-sm animate-in">
+    <table class="w-full text-left border-collapse">
+        <thead class="bg-slate-950/50 border-b border-slate-800">
+            <tr>
+                <th class="p-5 text-[10px] font-bold text-slate-500 uppercase tracking-widest">Timestamp</th>
+                <th class="p-5 text-[10px] font-bold text-slate-500 uppercase tracking-widest">Entity Type</th>
+                <th class="p-5 text-[10px] font-bold text-slate-500 uppercase tracking-widest">Masked Token</th>
+                <th class="p-5 text-[10px] font-bold text-slate-500 uppercase tracking-widest text-center">Action</th>
+            </tr>
+        </thead>
+        <tbody id="vault-table-body" class="divide-y divide-slate-800/50 font-mono text-sm">
+            <tr class="hover:bg-white/[0.02] transition-colors group">
+                <td class="p-5 text-slate-400 text-xs">${new Date().toLocaleString()}</td>
+                <td class="p-5"><span class="px-2 py-0.5 rounded bg-blue-500/10 text-blue-400 border border-blue-500/20 text-[10px] font-bold uppercase">Email</span></td>
+                <td class="p-5 text-slate-300">tok_em_9f2a</td>
+                <td class="p-5 text-center">
+                    <button onclick="openRevealModal('tok_em_9f2a')" class="px-4 py-1.5 rounded-lg bg-slate-800 border border-slate-700 text-slate-400 hover:text-white hover:bg-indigo-600 transition-all text-xs mx-auto flex items-center gap-2 group-hover:border-indigo-500/50">
+                        <i class="fas fa-unlock-keyhole"></i> Reveal Identity
+                    </button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<div id="decryptModal" class="fixed inset-0 z-[100] hidden flex items-center justify-center p-6 backdrop-blur-md bg-black/60">
+    <div class="bg-slate-900 border border-slate-700 w-full max-w-md rounded-3xl shadow-2xl p-8 animate-in">
+        <div class="flex items-center gap-4 mb-6">
+            <div class="w-12 h-12 bg-red-500/20 rounded-2xl flex items-center justify-center text-red-500 border border-red-500/30">
+                <i class="fas fa-user-secret text-xl"></i>
+            </div>
+            <div>
+                <h3 class="text-lg font-bold text-white tracking-tight">Access Verification</h3>
+                <p class="text-slate-500 text-[10px] font-bold uppercase">Identity Re-identification</p>
+            </div>
+        </div>
+
+        <div class="space-y-4">
+            <div class="p-3 bg-slate-950 rounded-xl border border-slate-800">
+                <p class="text-[9px] font-bold text-slate-600 uppercase mb-1">Target Token</p>
+                <p id="modalTokenID" class="text-indigo-400 font-mono text-xs">tok_XXXX</p>
+            </div>
+
+            <div class="space-y-1.5">
+                <label class="text-[10px] font-bold text-slate-500 uppercase tracking-widest ml-1">Investigation ID / Reason</label>
+                <input type="text" id="accessReason" placeholder="Ex: Audit-2026-Bengaluru" class="w-full bg-slate-950 border border-slate-800 rounded-xl p-3 focus:border-indigo-500 outline-none text-xs text-white">
+            </div>
+
+            <div class="space-y-1.5">
+                <label class="text-[10px] font-bold text-slate-500 uppercase tracking-widest ml-1">Master Compliance Key</label>
+                <input type="password" id="auditKey" placeholder="••••••••••••" class="w-full bg-slate-950 border border-slate-800 rounded-xl p-3 focus:border-indigo-500 outline-none text-xs text-white">
+            </div>
+
+            <div id="revealResult" class="hidden p-3 bg-emerald-500/10 border border-emerald-500/30 rounded-xl mt-4">
+                <p class="text-[9px] font-bold text-emerald-600 uppercase mb-1">Decrypted PII</p>
+                <p id="originalPII" class="text-white font-mono text-sm font-bold">---</p>
+            </div>
+
+            <div class="flex gap-3 mt-6">
+                <button onclick="closeModal()" class="flex-1 py-3 rounded-xl bg-slate-800 text-slate-300 font-bold text-xs hover:bg-slate-700 transition-all">Abort</button>
+                <button onclick="submitDecryption()" id="verifyBtn" class="flex-1 py-3 rounded-xl bg-indigo-600 text-white font-bold text-xs hover:bg-indigo-500 shadow-lg shadow-indigo-900/40 transition-all">Authorize Reveal</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="/static/js/main.js"></script>
+{% endblock %}

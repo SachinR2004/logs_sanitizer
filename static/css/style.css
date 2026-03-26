@@ -1,0 +1,124 @@
+/* PII SHIELD - Modernized Medical-Security Theme
+   Color Palette: Slate (Deep Navy), Indigo (Primary), Emerald (Success), Rose (Danger)
+*/
+
+:root {
+    --medical-blue: #3b82f6;
+    --medical-indigo: #6366f1;
+    --medical-emerald: #10b981;
+    --medical-rose: #f43f5e;
+    --medical-slate: #0f172a;
+    --terminal-bg: #020617;
+    --glass-border: rgba(255, 255, 255, 0.08);
+}
+
+/* 1. Global Reset & Typography */
+body {
+    background-color: #020617;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 2. Custom Medical Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 5px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: rgba(15, 23, 42, 0.5);
+    border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+    border: 1px solid var(--glass-border);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: var(--medical-indigo);
+}
+
+/* 3. The "Deep Focus" Terminal & Scanline Effect */
+#terminal {
+    position: relative;
+    background: radial-gradient(circle at 50% 50%, #0f172a 0%, #020617 100%);
+    box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Subtle Security Monitor Scanlines */
+#terminal::after {
+    content: " ";
+    display: block;
+    position: absolute;
+    top: 0; left: 0; bottom: 0; right: 0;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.15) 50%), 
+                linear-gradient(90deg, rgba(59, 130, 246, 0.02), rgba(16, 185, 129, 0.01), rgba(99, 102, 241, 0.02));
+    z-index: 20;
+    background-size: 100% 3px, 3px 100%;
+    pointer-events: none;
+    opacity: 0.4;
+}
+
+/* 4. Sophisticated Entry Animations */
+@keyframes fadeInUpBlur {
+    0% {
+        opacity: 0;
+        transform: translateY(15px) scale(0.98);
+        filter: blur(8px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+    }
+}
+
+.animate-in {
+    animation: fadeInUpBlur 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Shake animation for access denied */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-8px); }
+    75% { transform: translateX(8px); }
+}
+
+.animate-shake {
+    animation: shake 0.2s ease-in-out 0s 2;
+}
+
+/* 5. Bento Card Hover Effects */
+.bento-card {
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bento-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(99, 102, 241, 0.3);
+    background: rgba(30, 41, 59, 0.6);
+    box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5);
+}
+
+/* 6. Form & Input Focus Styling */
+.input-focus-glow:focus {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.15);
+}
+
+/* 7. Tab View Transition Logic */
+.tab-view {
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* 8. Print Optimization for Report.html */
+@media print {
+    body { background: white !important; color: black !important; }
+    .bg-slate-900\/60, .bg-slate-950, .bento-card { 
+        background: white !important; 
+        border: 1px solid #e2e8f0 !important;
+        box-shadow: none !important;
+    }
+    .text-white, .text-slate-400, .text-slate-500 { color: black !important; }
+    nav, button, #canary-card { display: none !important; }
+}
